@@ -8,27 +8,27 @@
 /// Used to verify the integrity of downloaded assets.
 const assetHashes = <String, String>{
   'isar_aarch64-pc-windows-msvc.dll':
-      'fabdd8a5d3a9ee279e77f7e8d59c1bf471dd4538a735869619026bfa172e5d3a',
+      'dd4f4b75d964e1c5b8c41d23c6034d1e2caec3c1e7364388616c498b0b70b701',
   'isar_x86_64-pc-windows-msvc.dll':
-      '207f59ae38986c22c667306b7cb127b02b7897bb672bd8369f82f386a6c9eef1',
+      'e18042b1030b3f23b29e9f1bdf00ec127315daf04ee260e2d02c7ace092d6289',
   'libisar_aarch64-apple-darwin.dylib':
-      '4a128328587139d4de1de69b1e381e21de8c67d3d9b42826d6b7c1f77028ba36',
+      '445e3b7b1bb2e1d1dcd7a31c1b763458882a165ddfa1dc6dbd31510d878d36cf',
   'libisar_aarch64-apple-ios-sim.dylib':
-      '224952bf504825d3f7789e03cb87bb0fb6e3fa0e1bf82c199729276f754b3b71',
+      '087c6e1bd45eb42fc740c3c24872c1c04b38227ba0287c457af6ef27d9d66e28',
   'libisar_aarch64-apple-ios.dylib':
-      '352d8da5672b0c0b53b2825582ecc515b4c5d0c2947a8ced10e371d1bf591221',
+      'e2d14ca6aa42b501dd3fefdee6720f71201729330d8bb160bdd269629b4d95ca',
   'libisar_aarch64-linux-android.so':
-      '2cd90bdc7dfa9a19fa8965500c6a413c8aae0ce3a9535f8bf8b8f2c86a3061d3',
+      '401f87f45e6b006fb213443d30cd5777cd834be3f389a36f28579cdb65e87c2d',
   'libisar_aarch64-unknown-linux-gnu.so':
-      '36b4ece73cde82046c444c424ddcdc7da5c3de2a714d1d65f118767acf19d9cb',
+      '91d177042d818c52ec678ea9c0ac19ad3418a0ef7ce88a947b0d9c423f82996c',
   'libisar_armv7-linux-androideabi.so':
-      'a430e827784fe82fdd7503f792c5e200e71b7fefedc22a40853a001240abf9bd',
+      '607aa6d902a6d014d2a51a6e5298954aef167c63304d149740fa9017f153b784',
   'libisar_x86_64-apple-darwin.dylib':
-      '7645c0acb9bf0dc9c53b45b2f7248e8f6b15546822b04b068b66826c33deb0fd',
+      '663c2333de62d2cb98af369bbcccc6afcc0faff08ec5ce66cbfa48b0eaeb46e2',
   'libisar_x86_64-apple-ios.dylib':
-      'f1450baaff131adbd2de9b3b554c0ecc39ca0ae9ae58ad671362f4b529c06c4d',
+      'e79c5c791074e43a3986480cc682c272acbf9fce5e695ab64ec950e19088cc76',
   'libisar_x86_64-linux-android.so':
-      '1cc7a00e3f851c95a72f3d2b8a724899090d6128b4e0f9736807790a4a24a24f',
+      '509e5ffea4b96707512a7b3990bdada407446a756de957ad9d4407a991001ac8',
   'libisar_x86_64-unknown-linux-gnu.so':
-      'a0da8f331f0698491b67e3043301849b0bf5c179cc093e57e05ce1f1c9c20610',
+      '49ebc4068db21ada1e435a68ac1720b5fba10abdca3a0f2cd63faabcdeef8364',
 };
